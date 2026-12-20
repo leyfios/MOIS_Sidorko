@@ -1,0 +1,39 @@
+========================================================
+ ОТЧЕТ: Доп.4 — дерево с мостами (Неориентированный граф)
+========================================================
+
+1. ИСХОДНЫЙ СПИСОК РЕБЕР:
+   (a,b) (b,c) (c,d) (c,e) (e,f) (f,g) 
+
+2. ТОЧКИ СОЧЛЕНЕНИЯ:
+   { b c e f }
+
+3. МОСТЫ:
+   { (a,b) (b,c) (c,d) (c,e) (e,f) (f,g) }
+
+4. КОМПОНЕНТЫ ДВУСВЯЗНОСТИ (БЛОКИ):
+   BCC 1 | Ребра: (c,d)
+   BCC 2 | Ребра: (f,g)
+   BCC 3 | Ребра: (e,f)
+   BCC 4 | Ребра: (c,e)
+   BCC 5 | Ребра: (b,c)
+   BCC 6 | Ребра: (a,b)
+
+   ИТОГО КОМПОНЕНТ: 6
+
+--------------------------------------------------------
+5. ГРАФИЧЕСКОЕ ПРЕДСТАВЛЕНИЕ (DOT-ФОРМАТ для Graphviz):
+
+graph G {
+  node [shape=circle];
+  b [style=filled, fillcolor=red];
+  c [style=filled, fillcolor=red];
+  e [style=filled, fillcolor=red];
+  f [style=filled, fillcolor=red];
+  a -- b [color=red, penwidth=2.0, style=dashed];
+  b -- c [color=red, penwidth=2.0, style=dashed];
+  c -- d [color=red, penwidth=2.0, style=dashed];
+  c -- e [color=red, penwidth=2.0, style=dashed];
+  e -- f [color=red, penwidth=2.0, style=dashed];
+  f -- g [color=red, penwidth=2.0, style=dashed];
+}

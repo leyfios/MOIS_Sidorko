@@ -1,0 +1,156 @@
+========================================================
+ ÎÒ×ÅÒ: ÁÎËÜØÎÉ ÃÐÀÔ — 60 âåðøèí, 10 SCC (Îðãðàô)
+========================================================
+
+1. ÈÑÕÎÄÍÛÉ ÑÏÈÑÎÊ ÄÓÃ:
+   (A0,A1) (A1,A2) (A2,A3) (A3,A4) (A4,A5) (A5,A0) (B0,B1) (B1,B2) (B2,B3) (B3,B4) (B4,B5) (B5,B0) (C0,C1) (C1,C2) (C2,C3) (C3,C4) (C4,C5) (C5,C0) (D0,D1) (D1,D2) (D2,D3) (D3,D4) (D4,D5) (D5,D0) (E0,E1) (E1,E2) (E2,E3) (E3,E4) (E4,E5) (E5,E0) (F0,F1) (F1,F2) (F2,F3) (F3,F4) (F4,F5) (F5,F0) (G0,G1) (G1,G2) (G2,G3) (G3,G4) (G4,G5) (G5,G0) (H0,H1) (H1,H2) (H2,H3) (H3,H4) (H4,H5) (H5,H0) (I0,I1) (I1,I2) (I2,I3) (I3,I4) (I4,I5) (I5,I0) (J0,J1) (J1,J2) (J2,J3) (J3,J4) (J4,J5) (J5,J0) (A5,B0) (B5,C0) (C5,D0) (D5,E0) (E5,F0) (F5,G0) (G5,H0) (H5,I0) (I5,J0) 
+
+2. ÊÎÌÏÎÍÅÍÒÛ ÑÈËÜÍÎÉ ÑÂßÇÍÎÑÒÈ (SCC):
+   SCC 1 | Âåðøèíû: A0, A1, A2, A3, A4, A5
+   SCC 2 | Âåðøèíû: B0, B1, B2, B3, B4, B5
+   SCC 3 | Âåðøèíû: C0, C1, C2, C3, C4, C5
+   SCC 4 | Âåðøèíû: D0, D1, D2, D3, D4, D5
+   SCC 5 | Âåðøèíû: E0, E1, E2, E3, E4, E5
+   SCC 6 | Âåðøèíû: F0, F1, F2, F3, F4, F5
+   SCC 7 | Âåðøèíû: G0, G1, G2, G3, G4, G5
+   SCC 8 | Âåðøèíû: H0, H1, H2, H3, H4, H5
+   SCC 9 | Âåðøèíû: I0, I1, I2, I3, I4, I5
+   SCC 10 | Âåðøèíû: J0, J1, J2, J3, J4, J5
+
+   ÈÒÎÃÎ ÊÎÌÏÎÍÅÍÒ: 10
+
+--------------------------------------------------------
+3. ÃÐÀÔÈ×ÅÑÊÎÅ ÏÐÅÄÑÒÀÂËÅÍÈÅ (DOT-ÔÎÐÌÀÒ äëÿ Graphviz):
+
+digraph G {
+  node [shape=circle];
+  A0 [style=filled, fillcolor=lightblue];
+  A1 [style=filled, fillcolor=lightblue];
+  A2 [style=filled, fillcolor=lightblue];
+  A3 [style=filled, fillcolor=lightblue];
+  A4 [style=filled, fillcolor=lightblue];
+  A5 [style=filled, fillcolor=lightblue];
+  B0 [style=filled, fillcolor=lightgreen];
+  B1 [style=filled, fillcolor=lightgreen];
+  B2 [style=filled, fillcolor=lightgreen];
+  B3 [style=filled, fillcolor=lightgreen];
+  B4 [style=filled, fillcolor=lightgreen];
+  B5 [style=filled, fillcolor=lightgreen];
+  C0 [style=filled, fillcolor=lightyellow];
+  C1 [style=filled, fillcolor=lightyellow];
+  C2 [style=filled, fillcolor=lightyellow];
+  C3 [style=filled, fillcolor=lightyellow];
+  C4 [style=filled, fillcolor=lightyellow];
+  C5 [style=filled, fillcolor=lightyellow];
+  D0 [style=filled, fillcolor=lightpink];
+  D1 [style=filled, fillcolor=lightpink];
+  D2 [style=filled, fillcolor=lightpink];
+  D3 [style=filled, fillcolor=lightpink];
+  D4 [style=filled, fillcolor=lightpink];
+  D5 [style=filled, fillcolor=lightpink];
+  E0 [style=filled, fillcolor=lightblue];
+  E1 [style=filled, fillcolor=lightblue];
+  E2 [style=filled, fillcolor=lightblue];
+  E3 [style=filled, fillcolor=lightblue];
+  E4 [style=filled, fillcolor=lightblue];
+  E5 [style=filled, fillcolor=lightblue];
+  F0 [style=filled, fillcolor=lightgreen];
+  F1 [style=filled, fillcolor=lightgreen];
+  F2 [style=filled, fillcolor=lightgreen];
+  F3 [style=filled, fillcolor=lightgreen];
+  F4 [style=filled, fillcolor=lightgreen];
+  F5 [style=filled, fillcolor=lightgreen];
+  G0 [style=filled, fillcolor=lightyellow];
+  G1 [style=filled, fillcolor=lightyellow];
+  G2 [style=filled, fillcolor=lightyellow];
+  G3 [style=filled, fillcolor=lightyellow];
+  G4 [style=filled, fillcolor=lightyellow];
+  G5 [style=filled, fillcolor=lightyellow];
+  H0 [style=filled, fillcolor=lightpink];
+  H1 [style=filled, fillcolor=lightpink];
+  H2 [style=filled, fillcolor=lightpink];
+  H3 [style=filled, fillcolor=lightpink];
+  H4 [style=filled, fillcolor=lightpink];
+  H5 [style=filled, fillcolor=lightpink];
+  I0 [style=filled, fillcolor=lightblue];
+  I1 [style=filled, fillcolor=lightblue];
+  I2 [style=filled, fillcolor=lightblue];
+  I3 [style=filled, fillcolor=lightblue];
+  I4 [style=filled, fillcolor=lightblue];
+  I5 [style=filled, fillcolor=lightblue];
+  J0 [style=filled, fillcolor=lightgreen];
+  J1 [style=filled, fillcolor=lightgreen];
+  J2 [style=filled, fillcolor=lightgreen];
+  J3 [style=filled, fillcolor=lightgreen];
+  J4 [style=filled, fillcolor=lightgreen];
+  J5 [style=filled, fillcolor=lightgreen];
+  A0 -> A1;
+  A1 -> A2;
+  A2 -> A3;
+  A3 -> A4;
+  A4 -> A5;
+  A5 -> A0;
+  A5 -> B0;
+  B0 -> B1;
+  B1 -> B2;
+  B2 -> B3;
+  B3 -> B4;
+  B4 -> B5;
+  B5 -> B0;
+  B5 -> C0;
+  C0 -> C1;
+  C1 -> C2;
+  C2 -> C3;
+  C3 -> C4;
+  C4 -> C5;
+  C5 -> C0;
+  C5 -> D0;
+  D0 -> D1;
+  D1 -> D2;
+  D2 -> D3;
+  D3 -> D4;
+  D4 -> D5;
+  D5 -> D0;
+  D5 -> E0;
+  E0 -> E1;
+  E1 -> E2;
+  E2 -> E3;
+  E3 -> E4;
+  E4 -> E5;
+  E5 -> E0;
+  E5 -> F0;
+  F0 -> F1;
+  F1 -> F2;
+  F2 -> F3;
+  F3 -> F4;
+  F4 -> F5;
+  F5 -> F0;
+  F5 -> G0;
+  G0 -> G1;
+  G1 -> G2;
+  G2 -> G3;
+  G3 -> G4;
+  G4 -> G5;
+  G5 -> G0;
+  G5 -> H0;
+  H0 -> H1;
+  H1 -> H2;
+  H2 -> H3;
+  H3 -> H4;
+  H4 -> H5;
+  H5 -> H0;
+  H5 -> I0;
+  I0 -> I1;
+  I1 -> I2;
+  I2 -> I3;
+  I3 -> I4;
+  I4 -> I5;
+  I5 -> I0;
+  I5 -> J0;
+  J0 -> J1;
+  J1 -> J2;
+  J2 -> J3;
+  J3 -> J4;
+  J4 -> J5;
+  J5 -> J0;
+}

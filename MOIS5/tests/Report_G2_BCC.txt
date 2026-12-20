@@ -1,0 +1,36 @@
+========================================================
+ нрвер: G2 (БЮПХЮМР 3) (мЕНПХЕМРХПНБЮММШИ ЦПЮТ)
+========================================================
+
+1. хяундмши яохянй пеаеп:
+   (a,b) (a,c) (b,c) (c,d) (d,e) (e,f) 
+
+2. рнвйх янвкемемхъ:
+   { c d e }
+
+3. лнярш:
+   { (c,d) (d,e) (e,f) }
+
+4. йнлонмемрш дбсябъгмнярх (акнйх):
+   BCC 1 | пЕАПЮ: (e,f)
+   BCC 2 | пЕАПЮ: (d,e)
+   BCC 3 | пЕАПЮ: (c,d)
+   BCC 4 | пЕАПЮ: (c,a), (b,c), (a,b)
+
+   хрнцн йнлонмемр: 4
+
+--------------------------------------------------------
+5. цпютхвеяйне опедярюбкемхе (DOT-тнплюр ДКЪ Graphviz):
+
+graph G {
+  node [shape=circle];
+  c [style=filled, fillcolor=red];
+  d [style=filled, fillcolor=red];
+  e [style=filled, fillcolor=red];
+  a -- b;
+  a -- c;
+  b -- c;
+  c -- d [color=red, penwidth=2.0, style=dashed];
+  d -- e [color=red, penwidth=2.0, style=dashed];
+  e -- f [color=red, penwidth=2.0, style=dashed];
+}

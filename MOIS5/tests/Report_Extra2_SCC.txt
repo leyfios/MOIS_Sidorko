@@ -1,0 +1,28 @@
+========================================================
+ ÎÒ×ÅÒ: Äîï.2 — öåïî÷êà SCC (Îðãðàô)
+========================================================
+
+1. ÈÑÕÎÄÍÛÉ ÑÏÈÑÎÊ ÄÓÃ:
+   (a,b) (b,a) (b,c) (c,d) (d,c) 
+
+2. ÊÎÌÏÎÍÅÍÒÛ ÑÈËÜÍÎÉ ÑÂßÇÍÎÑÒÈ (SCC):
+   SCC 1 | Âåðøèíû: a, b
+   SCC 2 | Âåðøèíû: c, d
+
+   ÈÒÎÃÎ ÊÎÌÏÎÍÅÍÒ: 2
+
+--------------------------------------------------------
+3. ÃÐÀÔÈ×ÅÑÊÎÅ ÏÐÅÄÑÒÀÂËÅÍÈÅ (DOT-ÔÎÐÌÀÒ äëÿ Graphviz):
+
+digraph G {
+  node [shape=circle];
+  a [style=filled, fillcolor=lightblue];
+  b [style=filled, fillcolor=lightblue];
+  c [style=filled, fillcolor=lightgreen];
+  d [style=filled, fillcolor=lightgreen];
+  a -> b;
+  b -> a;
+  b -> c;
+  c -> d;
+  d -> c;
+}

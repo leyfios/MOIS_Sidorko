@@ -1,0 +1,14 @@
+TASK 1. PERMUTATION
+Permutation: 354261
+
+Independent cycles:
+(1 3 4 2 5 6 ) 
+
+Transposition decomposition:
+(1 6)(1 5)(1 2)(1 4)(1 3)
+
+Number of transpositions: 5
+Permutation order: 6
+Number of inversions: 9
+Parity by transpositions: Odd
+Parity by inversions: Odd
